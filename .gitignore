@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+.cache/
+.vercel/
+reports/*
+eval/*.json
+!reports/.gitkeep
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
